@@ -1,7 +1,8 @@
 1) [[Introduction]]
-    - [[Principles]]
+    
+    a) [[Principles]]
 
-	- [[Why pytigon]]
+    b) [[Why pytigon]]
 
 	- [[Structure]]
 
