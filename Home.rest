@@ -50,6 +50,4 @@ Features
     
 [[Pytigon documentaction|index]]
 
-'Pytigon documentaction'__
-
-__ index_
+'Pytigon documentaction'_
