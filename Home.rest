@@ -50,4 +50,4 @@ Features
     
 [[Pytigon documentaction|index]]
 
-:link: index[Pytigon documentaction]
+index_
