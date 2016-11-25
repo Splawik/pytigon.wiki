@@ -1,5 +1,4 @@
 1) [[Introduction]]
-
     - [[Principles]]
 
 	- [[Why pytigon]]
