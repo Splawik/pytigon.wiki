@@ -48,9 +48,4 @@ Features
     
 [[Features - read more]]    
     
-
-.. toctree::
-   :maxdepth: 2
-
-   index
-   ...
+[[index|Pytigon documentaction]]
